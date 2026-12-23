@@ -14,14 +14,12 @@ NOSTRES is a free, independent guide for people who have moved abroad. It has no
 
 ## Independence rule
 
-NOSTRES names concrete providers in its routes (banks, health insurers, mobile operators and others), taken only from their own official pages. To keep these routes neutral:
+Support does not influence the content of routes or the choice of providers, and never buys a place, a mention, an order or a recommendation in a route. Supporters can choose the area of work, but not the content of recommendations.
 
-- **A company that appears, or could appear, as a provider option in NOSTRES routes cannot be a sponsor.**
-- Support never buys a place, a mention, an order or a recommendation in a route.
-- Sponsors do not see user data. NOSTRES does not collect names, addresses or document numbers, and answers stay in the user's browser.
-- Organisations and companies that support the project are listed publicly with the period of their support.
+- Supporters do not see user data. NOSTRES does not collect names, addresses or document numbers, and answers stay in the user's browser.
+- The name of a supporting organisation is published as text, only with its consent. Anonymous support is possible.
 
-Welcome as sponsors: individuals, foundations, non-profit organisations, companies that hire international staff, and technology companies offering services in kind (hosting, translation, testing).
+Anyone can support the project, an individual or an organisation, with money or with services in kind (hosting, translation, testing).
 
 ## How to support
 
